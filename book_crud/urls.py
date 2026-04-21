@@ -17,6 +17,11 @@ Including another URLconf
 from django.contrib import admin
 from django.urls import path
 
+from store.views import BookListCreateView
+
 urlpatterns = [
     path('admin/', admin.site.urls),
+
+    path("api/books/",BookListCreateView.as_view()),
+    
 ]
